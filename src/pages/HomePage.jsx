@@ -241,7 +241,7 @@ const HomePage = ({ darkMode, onToggleDarkMode }) => {
               }
               secondary={
                 <>
-                  <strong>Ciaran Regan</strong>, Kai Arulkumaran, Luke Darlow, Stefania Druga, Sebastian Risi, Llion Jones. <em>NeurIPS 2026 Workshop: PALM; ICLR 2027.</em>
+                  <strong>Ciaran Regan</strong>, Kai Arulkumaran, Luke Darlow, Stefania Druga, Sebastian Risi, Llion Jones. <em>ICLR 2027.</em>
                 </>
               }
             />
